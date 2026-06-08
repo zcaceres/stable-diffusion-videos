@@ -1,5 +1,5 @@
 transformers
-diffusers==0.6.0
+diffusers==0.38.0
 scipy
 fire
 gradio
